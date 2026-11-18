@@ -1,18 +1,14 @@
 {
-  "defaultModel": "glm-5.3-flash",
+  "defaultModel": "qwen4-max-preview",
   "defaultProvider": "litellm",
-  "defaultThinkingLevel": "high",
+  "defaultThinkingLevel": "medium",
   "hideThinkingBlock": false,
-  "lastChangelogVersion": "1.5.0",
-  "defaultTools": [
-    "+codemode"
-  ],
+  "lastChangelogVersion": "1.5.2",
+  "defaultTools": ["+codemode"],
   "packages": [
     {
       "source": "npm:pi-subagents",
-      "prompts": [
-        "-prompts/review-loop.md"
-      ]
+      "prompts": ["-prompts/review-loop.md"]
     },
     "git:github.com/nicobailon/visual-explainer@5f378868e0ea745a6284b51e710c390f0c76f72c",
     "npm:@plannotator/pi-extension",
@@ -89,7 +85,7 @@
         ]
       },
       "oracle": {
-        "model": "litellm/kimi-k3",
+        "model": "litellm/qwen3.8-max",
         "thinking": "high",
         "acceptanceRole": "read-only",
         "tools": [
@@ -145,8 +141,8 @@
         ]
       },
       "reviewer": {
-        "model": "litellm/glm-5.3-flash",
-        "thinking": "max",
+        "model": "litellm/qwen3.8-max",
+        "thinking": "xhigh",
         "acceptanceRole": "read-only",
         "tools": [
           "read",
@@ -155,17 +151,12 @@
           "ls",
           "bash",
           "watchdog_diff",
+          "contact_supervisor",
           "mcp:context7",
           "mcp:codegraph"
         ],
-        "skills": [
-          "caveman",
-          "caveman-review",
-          "ponytail"
-        ],
-        "excludeTools": [
-          "github_github-ui_get"
-        ]
+        "skills": ["caveman", "caveman-review", "ponytail"],
+        "excludeTools": ["github_github-ui_get"]
       },
       "scout": {
         "model": "litellm/deepseek-v4.1-flash",
@@ -178,6 +169,7 @@
           "ls",
           "bash",
           "write",
+          "contact_supervisor",
           "mcp:github",
           "mcp:codegraph"
         ],
@@ -200,6 +192,7 @@
           "bash",
           "edit",
           "write",
+          "contact_supervisor",
           "mcp:github",
           "mcp:context7",
           "mcp:searxng",
@@ -207,12 +200,7 @@
           "mcp:codegraph",
           "mcp:playwright"
         ],
-        "skills": [
-          "caveman",
-          "caveman-commit",
-          "tdd",
-          "ponytail"
-        ],
+        "skills": ["caveman", "caveman-commit", "tdd", "ponytail"],
         "excludeTools": [
           "github_github-ui_get",
           "github_get_github_get_me_ui",
@@ -228,13 +216,14 @@
     }
   },
   "enabledModels": [
-    "litellm/minimax-m3",
+    "litellm/minimax-m3.1-flash",
     "litellm/deepseek-v4.1-flash",
     "litellm/glm-5.3",
     "litellm/glm-5.3-flash",
     "litellm/qwen3.8-max",
     "litellm/qwen3.8-flash",
-    "litellm/kimi-k3"
+    "litellm/kimi-k3.1-pro",
+    "litellm/qwen4-max-preview"
   ],
   "litellm": {
     "skills": {
@@ -251,11 +240,11 @@
   ],
   "showCacheMissNotices": true,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.87.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.89.0",
     "{\"source\":\"git:github.com/nicobailon/visual-explainer@5f378868e0ea745a6284b51e710c390f0c76f72c\",\"scope\":\"user\"}": "0.14.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0",
-    "{\"source\":\"npm:pi-atelier\",\"scope\":\"user\"}": "0.18.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-atelier\",\"scope\":\"user\"}": "0.20.1",
     "{\"source\":\"git:github.com/Kilo-Org/kilo-pi-provider@v2026.09.3\",\"scope\":\"user\"}": "2026.09.3"
   }
 }

@@ -3,7 +3,7 @@
   "asyncByDefault": true,
   "defaultSubagentContext": "fresh",
   "worktree": false,
-  "worktreeBaseDir": ".pi/worktrees",
+  "worktreeBaseDir": "~/.pi/agent/worktrees",
   "artifactDir": "project",
   "missions": {
     "enabled": true,
