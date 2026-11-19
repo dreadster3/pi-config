@@ -85,7 +85,7 @@
         ]
       },
       "oracle": {
-        "model": "litellm/qwen3.8-max",
+        "model": "litellm/qwen4-max-preview",
         "thinking": "high",
         "acceptanceRole": "read-only",
         "tools": [
@@ -141,7 +141,7 @@
         ]
       },
       "reviewer": {
-        "model": "litellm/qwen3.8-max",
+        "model": "litellm/qwen4-max-preview",
         "thinking": "xhigh",
         "acceptanceRole": "read-only",
         "tools": [
