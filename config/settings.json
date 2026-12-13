@@ -1,9 +1,9 @@
 {
-  "defaultModel": "qwen4-max-preview",
+  "defaultModel": "qwen4-max",
   "defaultProvider": "litellm",
   "defaultThinkingLevel": "medium",
   "hideThinkingBlock": false,
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.10.0",
   "defaultTools": ["+codemode"],
   "packages": [
     {
@@ -13,9 +13,9 @@
     "git:github.com/nicobailon/visual-explainer@5f378868e0ea745a6284b51e710c390f0c76f72c",
     "npm:@plannotator/pi-extension",
     "git:github.com/dreadster3/pi-config",
-    "npm:@juicesharp/rpiv-ask-user-question@v2.15.0",
-    "npm:@juicesharp/rpiv-todo@v2.15.0",
-    "npm:@juicesharp/rpiv-btw@v2.15.0",
+    "npm:@juicesharp/rpiv-ask-user-question@v2.16.0",
+    "npm:@juicesharp/rpiv-todo@v2.16.0",
+    "npm:@juicesharp/rpiv-btw@v2.16.0",
     {
       "skills": [
         "skills/algorithmic-art",
@@ -43,15 +43,14 @@
       "source": "git:github.com/JuliusBrussee/caveman@d262ab3882952a59312ff3537cd86d894523c5ab"
     },
     "npm:pi-mcp-adapter",
-    "npm:pi-provider-litellm@4.7.2",
+    "npm:pi-provider-litellm@5.0.0",
     "npm:@dietrichgebert/ponytail",
     "npm:pi-intercom",
     "npm:@ff-labs/pi-fff",
     "npm:pi-web-access",
     "npm:pi-atelier",
-    {
-      "source": "/home/dreadster/.config/nono/packages/nolabs-ai/pi"
-    }
+    "npm:@langfuse/pi-observability-plugin",
+    "npm:pi-sandbox"
   ],
   "subagents": {
     "defaultModel": "deepseek-v4.1-flash",
@@ -81,11 +80,12 @@
           "github_get_github_pr_edit_ui",
           "github_get_github_pr_write_ui",
           "terraform_get_terraform_terraform_module_development_guide",
-          "terraform_get_terraform_terraform_style_guide"
+          "terraform_get_terraform_terraform_style_guide",
+          "context7_get_context7_context7_mcp"
         ]
       },
       "oracle": {
-        "model": "litellm/qwen4-max-preview",
+        "model": "litellm/qwen4-max",
         "thinking": "high",
         "acceptanceRole": "read-only",
         "tools": [
@@ -109,7 +109,8 @@
           "terraform_get_terraform_terraform_module_development_guide",
           "terraform_get_terraform_terraform_style_guide",
           "searxng_get_searxng_server_configuration",
-          "searxng_get_searxng_usage_guide"
+          "searxng_get_searxng_usage_guide",
+          "context7_get_context7_context7_mcp"
         ]
       },
       "researcher": {
@@ -137,12 +138,13 @@
           "terraform_get_terraform_terraform_module_development_guide",
           "terraform_get_terraform_terraform_style_guide",
           "searxng_get_searxng_server_configuration",
-          "searxng_get_searxng_usage_guide"
+          "searxng_get_searxng_usage_guide",
+          "context7_get_context7_context7_mcp"
         ]
       },
       "reviewer": {
-        "model": "litellm/qwen4-max-preview",
-        "thinking": "xhigh",
+        "model": "litellm/glm-5.4",
+        "thinking": "max",
         "acceptanceRole": "read-only",
         "tools": [
           "read",
@@ -156,7 +158,10 @@
           "mcp:codegraph"
         ],
         "skills": ["caveman", "caveman-review", "ponytail"],
-        "excludeTools": ["github_github-ui_get"]
+        "excludeTools": [
+          "github_github-ui_get",
+          "context7_get_context7_context7_mcp"
+        ]
       },
       "scout": {
         "model": "litellm/deepseek-v4.1-flash",
@@ -210,7 +215,8 @@
           "terraform_get_terraform_terraform_module_development_guide",
           "terraform_get_terraform_terraform_style_guide",
           "searxng_get_searxng_server_configuration",
-          "searxng_get_searxng_usage_guide"
+          "searxng_get_searxng_usage_guide",
+          "context7_get_context7_context7_mcp"
         ]
       }
     }
@@ -218,12 +224,12 @@
   "enabledModels": [
     "litellm/minimax-m3.1-flash",
     "litellm/deepseek-v4.1-flash",
-    "litellm/glm-5.3",
     "litellm/glm-5.3-flash",
-    "litellm/qwen3.8-max",
+    "litellm/glm-5.4",
     "litellm/qwen3.8-flash",
     "litellm/kimi-k3.1-pro",
-    "litellm/qwen4-max-preview"
+    "litellm/qwen4-max",
+    "litellm/muse-ember-1.1"
   ],
   "litellm": {
     "skills": {
@@ -238,13 +244,19 @@
     "-builtin:mcp",
     "/home/dreadster/.hindsight/coding-agents/dist/pi.js"
   ],
-  "showCacheMissNotices": true,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.89.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"git:github.com/nicobailon/visual-explainer@5f378868e0ea745a6284b51e710c390f0c76f72c\",\"scope\":\"user\"}": "0.14.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:pi-atelier\",\"scope\":\"user\"}": "0.20.1",
+    "{\"source\":\"npm:pi-atelier\",\"scope\":\"user\"}": "0.22.0",
     "{\"source\":\"git:github.com/Kilo-Org/kilo-pi-provider@v2026.09.3\",\"scope\":\"user\"}": "2026.09.3"
+  },
+  "deviceId": "d803174b-c51f-42ee-ac1e-b93a1fee8e27",
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
   }
 }

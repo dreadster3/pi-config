@@ -3,12 +3,13 @@
   "enableAccessRequestTool": true,
   "sandboxUserShell": true,
   "permissionPromptTimeoutSeconds": 600,
-  "allowBrowserProcess": true,
+  "allowBrowserProcess": false,
   "network": {
     "disabled": false,
     "allowLocalBinding": true,
     "allowUnauthenticatedSocksProxy": true,
     "allowAllUnixSockets": true,
+    "allowSSHAgentSocket": true,
     "allowedDomains": [
       "localhost",
       "127.0.0.1",
@@ -29,9 +30,8 @@
       "~/.local",
       "~/.nix-profile",
       "~/.cache",
-      "~/.ssh/id_ed25519_sign",
-      "~/.ssh/*.pub",
       "~/Library",
+      "~/.ssh/*.pub",
       "/nix/store"
     ],
     "allowWrite": [".", "/tmp", "~/.pi/"],
