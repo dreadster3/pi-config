@@ -14,5 +14,6 @@
   "fleetKeybindings": {
     "pageUp": ["ctrl+u", "pageUp"],
     "pageDown": ["ctrl+d", "pageDown"]
-  }
+  },
+  "disabled-features": ["session-sharing"]
 }
