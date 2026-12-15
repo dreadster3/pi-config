@@ -40,9 +40,22 @@
       "~/.nix-profile",
       "~/Library",
       "~/.ssh/*.pub",
-      "/nix/store"
+      "~/Documents/projects/github/dotfiles",
+      "/nix/store",
+      "~/.plannotator",
+      "~/.docker"
     ],
-    "allowWrite": [".", "/tmp", "~/.pi/", "~/.ssh/known_hosts", "~/.cache"],
+    "allowWrite": [
+      ".",
+      "/tmp",
+      "~/.pi/",
+      "~/.ssh/known_hosts",
+      "~/.cache",
+
+      "~/go/pkg",
+      "$TMPDIR",
+      "~/Library/Caches/go-build/"
+    ],
     "denyWrite": [".env", ".env.*", "*.pem", "*.key"]
   }
 }
