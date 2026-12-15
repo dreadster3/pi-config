@@ -21,7 +21,10 @@
       "proxy.golang.org",
       "sum.golang.org",
       "pkg.go.dev",
-      "vuln.go.dev"
+      "vuln.go.dev",
+
+      "pypi.org",
+      "files.pythonhosted.org"
     ],
     "deniedDomains": []
   },
@@ -35,12 +38,11 @@
       "~/go/bin",
       "~/.local",
       "~/.nix-profile",
-      "~/.cache",
       "~/Library",
       "~/.ssh/*.pub",
       "/nix/store"
     ],
-    "allowWrite": [".", "/tmp", "~/.pi/"],
+    "allowWrite": [".", "/tmp", "~/.pi/", "~/.ssh/known_hosts", "~/.cache"],
     "denyWrite": [".env", ".env.*", "*.pem", "*.key"]
   }
 }
