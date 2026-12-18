@@ -1,36 +1,30 @@
 {
   "settings": {
-    "semanticSearch": { "model": "litellm/jev-1.14" },
+    "semanticSearch": { "model": "litellm/clef" },
     "approveTools": "destructive"
   },
   "mcpServers": {
     "github": {
-      "url": "https://<litellm-url>/github/mcp",
+      "url": "${LITELLM_BASE_URL}/github/mcp",
       "auth": "oauth",
+      "openUi": false,
       "headers": {
         "x-litellm-api-key": "Bearer ${LITELLM_API_KEY}"
       }
     },
     "searxng": {
-      "url": "https://<litellm-url>/searxng/mcp",
+      "url": "${LITELLM_BASE_URL}/searxng/mcp",
       "auth": "bearer",
       "bearerToken": "${LITELLM_API_KEY}",
       "directTools": ["searxng-searxng_web_search", "searxng-web_url_read"]
     },
-    "terraform": {
-      "url": "https://<litellm-url>/terraform/mcp",
+    "context7": {
+      "url": "${LITELLM_BASE_URL}/context7/mcp",
       "auth": "bearer",
       "bearerToken": "${LITELLM_API_KEY}"
     },
-    "context7": {
-      "url": "https://<litellm-url>/context7/mcp",
-      "auth": "oauth",
-      "headers": {
-        "x-litellm-api-key": "Bearer ${LITELLM_API_KEY}"
-      }
-    },
-    "excalidraw": {
-      "url": "https://<litellm-url>/excalidraw/mcp",
+    "terraform": {
+      "url": "${LITELLM_BASE_URL}/terraform/mcp",
       "auth": "bearer",
       "bearerToken": "${LITELLM_API_KEY}"
     },
@@ -47,6 +41,28 @@
       "command": "codegraph",
       "args": ["serve", "--mcp"],
       "directTools": true
+    },
+    "excalidraw": {
+      "url": "${LITELLM_BASE_URL}/excalidraw/mcp",
+      "auth": "bearer",
+      "bearerToken": "${LITELLM_API_KEY}"
+    },
+    "siderolabs": {
+      "url": "${LITELLM_BASE_URL}/siderolabs/mcp",
+      "auth": "bearer",
+      "bearerToken": "${LITELLM_API_KEY}"
+    },
+    "victoria-metrics": {
+      "url": "${LITELLM_BASE_URL}/victoria_metrics/mcp",
+      "auth": "bearer",
+      "exposeResources": false,
+      "bearerToken": "${LITELLM_API_KEY}"
+    },
+    "victoria-logs": {
+      "url": "${LITELLM_BASE_URL}/victoria_logs/mcp",
+      "auth": "bearer",
+      "exposeResources": false,
+      "bearerToken": "${LITELLM_API_KEY}"
     }
   }
 }
