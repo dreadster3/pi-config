@@ -24,7 +24,9 @@
       "vuln.go.dev",
 
       "pypi.org",
-      "files.pythonhosted.org"
+      "files.pythonhosted.org",
+
+      "registry.npmjs.org"
     ],
     "deniedDomains": []
   },

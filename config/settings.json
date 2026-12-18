@@ -53,7 +53,6 @@
     "npm:@ff-labs/pi-fff",
     "npm:pi-web-access",
     "npm:pi-atelier",
-    "npm:@langfuse/pi-observability-plugin",
     "npm:pi-sandbox"
   ],
   "subagents": {
