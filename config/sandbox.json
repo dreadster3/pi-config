@@ -31,7 +31,7 @@
     "deniedDomains": []
   },
   "filesystem": {
-    "denyRead": ["/home", "/Users"],
+    "denyRead": ["*.env", ".env.*", "*.pem", "*.key", "/home", "/Users"],
     "allowRead": [
       ".",
       "~/.config",
@@ -57,7 +57,6 @@
       "~/go/pkg",
       "$TMPDIR",
       "~/Library/Caches/go-build/"
-    ],
-    "denyWrite": [".env", ".env.*", "*.pem", "*.key"]
+    ]
   }
 }
