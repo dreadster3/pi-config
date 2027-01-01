@@ -1,5 +1,5 @@
 {
-  "defaultModel": "qwen4-max",
+  "defaultModel": "kimi-k3.2-flash",
   "defaultProvider": "litellm",
   "defaultThinkingLevel": "medium",
   "hideThinkingBlock": false,
@@ -14,7 +14,7 @@
         "-prompts/review-loop.md"
       ]
     },
-    "git:github.com/nicobailon/visual-explainer@5f378868e0ea745a6284b51e710c390f0c76f72c",
+    "git:github.com/nicobailon/visual-explainer@147ecdc8c5a096f1ddd6319db8be9ee7f6ee9821",
     "npm:@plannotator/pi-extension",
     "git:github.com/dreadster3/pi-config",
     "npm:@juicesharp/rpiv-ask-user-question@v2.16.0",
@@ -44,10 +44,10 @@
         "skills/caveman-stats",
         "skills/safe-refactor"
       ],
-      "source": "git:github.com/JuliusBrussee/caveman@d262ab3882952a59312ff3537cd86d894523c5ab"
+      "source": "git:github.com/JuliusBrussee/caveman@35c0b3066f039a5e49f07faec2585270da15e37f"
     },
     "npm:pi-mcp-adapter",
-    "npm:pi-provider-litellm@5.0.0",
+    "npm:pi-provider-litellm@5.2.0",
     "npm:@dietrichgebert/ponytail",
     "npm:pi-intercom",
     "npm:@ff-labs/pi-fff",
@@ -117,8 +117,8 @@
         ]
       },
       "researcher": {
-        "model": "litellm/deepseek-v4.1-flash",
-        "thinking": "medium",
+        "model": "litellm/kimi-k3.2-flash",
+        "thinking": "high",
         "tools": [
           "read",
           "write",
@@ -235,15 +235,12 @@
   },
   "enabledModels": [
     "litellm/deepseek-v4.1-flash",
-    "litellm/kimi-k3.1-pro",
     "litellm/qwen4-max",
-    "litellm/qwen3.8-flash",
-    "litellm/hy4",
-    "litellm/ergo",
     "litellm/gpt-6.3-astra",
     "litellm/gpt-6.2-sol",
     "litellm/gpt-6.1-terra",
-    "llama-swap/qwen4-35b-a3b"
+    "llama-swap/qwen4-35b-a3b",
+    "litellm/kimi-k3.2-flash"
   ],
   "litellm": {
     "skills": {
@@ -263,8 +260,9 @@
     "{\"source\":\"git:github.com/nicobailon/visual-explainer@5f378868e0ea745a6284b51e710c390f0c76f72c\",\"scope\":\"user\"}": "0.14.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
-    "{\"source\":\"npm:pi-atelier\",\"scope\":\"user\"}": "0.22.0",
-    "{\"source\":\"git:github.com/Kilo-Org/kilo-pi-provider@v2026.09.3\",\"scope\":\"user\"}": "2026.09.3"
+    "{\"source\":\"npm:pi-atelier\",\"scope\":\"user\"}": "0.23.0",
+    "{\"source\":\"git:github.com/Kilo-Org/kilo-pi-provider@v2026.09.3\",\"scope\":\"user\"}": "2026.09.3",
+    "{\"source\":\"git:github.com/nicobailon/visual-explainer@147ecdc8c5a096f1ddd6319db8be9ee7f6ee9821\",\"scope\":\"user\"}": "0.16.0"
   },
   "deviceId": "d803174b-c51f-42ee-ac1e-b93a1fee8e27",
   "notices": {

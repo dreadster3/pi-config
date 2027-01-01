@@ -1,6 +1,6 @@
 {
   "settings": {
-    "semanticSearch": { "model": "litellm/clef" },
+    "semanticSearch": { "model": "litellm/clef-2" },
     "approveTools": "destructive"
   },
   "mcpServers": {
